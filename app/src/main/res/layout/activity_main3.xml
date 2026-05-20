@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FFF6FA"
+    tools:context=".MainActivity3">
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="399dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="TÌM ƯỚC CHUNG LỚN NHẤT CỦA 2 SỐ"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/editsa"
+        android:layout_width="397dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:hint="nhập số a"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/editsob"
+        android:layout_width="391dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="nhập số b"
+        android:inputType="number" />
+
+    <TextView
+        android:id="@+id/txtUC"
+        android:layout_width="392dp"
+        android:layout_height="41dp"
+        android:layout_marginTop="20dp"
+        android:text="ước chung lớn nhất 2 số là:" />
+
+    <EditText
+        android:id="@+id/editUC"
+        android:layout_width="395dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:enabled="false"
+        android:hint="Kết quả" />
+
+    <Button
+        android:id="@+id/btnUC"
+        android:layout_width="394dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#7E57C2"
+        android:text="ƯỚC CHUNG LỚN NHẤT"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnexit"
+        android:layout_width="390dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#7E57C2"
+        android:text="THOÁT"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FFF6FA"
+    tools:context=".MainActivity2">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="319dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="TRÒ CHƠI SỐ LỚN SỐ NHỎ"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/editsothu1"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:hint="số thứ nhất"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/editsothu2"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="số thứ 2"
+        android:inputType="number" />
+
+    <TextView
+        android:id="@+id/txtketqua"
+        android:layout_width="400dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="kết quả" />
+
+    <Button
+        android:id="@+id/btnbatdau"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#7E57C2"
+        android:text="BẮT ĐẦU CHƠI"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnexit"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#7E57C2"
+        android:text="THOÁT"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>

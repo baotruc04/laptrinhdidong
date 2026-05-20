@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FFF8FF">
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KIỂM TRA 01"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:id="@+id/btnopen01"
+        android:layout_width="680dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#673AB7"
+        android:text="OPEN ACTIVITY 01"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnopen02"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OPEN ACTIVITY 02"
+        android:backgroundTint="#673AB7"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="24dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/txttensinhvien"
+            android:layout_width="405dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:text="TÊN SINH VIÊN ..." />
+
+        <TextView
+            android:id="@+id/txtlop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LỚP ..." />
+    </LinearLayout>
+</LinearLayout>
